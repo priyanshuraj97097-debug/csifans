@@ -18,18 +18,17 @@ export type Database = {
         Row: {
           category_slug: string
           created_at: string
-          data: NonNullable<Json>
+          data: Json
           id: string
           is_published: boolean
           slug: string
           sort_order: number
           updated_at: string
         }
-        ComputedFields: never
         Insert: {
           category_slug: string
           created_at?: string
-          data?: NonNullable<Json>
+          data?: Json
           id?: string
           is_published?: boolean
           slug: string
@@ -39,7 +38,7 @@ export type Database = {
         Update: {
           category_slug?: string
           created_at?: string
-          data?: NonNullable<Json>
+          data?: Json
           id?: string
           is_published?: boolean
           slug?: string
@@ -53,7 +52,7 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      is_csi_admin: { Args: Record<PropertyKey, never>; Returns: boolean }
+      is_csi_admin: { Args: never; Returns: boolean }
     }
     Enums: {
       [_ in never]: never
