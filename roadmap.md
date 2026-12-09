@@ -1,5 +1,11 @@
 # Production deployment fixes
 
+## Catalogue price and warranty update
+- [ ] Reconcile the corrected 2026–27 catalogue with bundled and live product rows without merging distinct models.
+- [ ] Add missing catalogue models with their own detail URLs and catalogue images.
+- [ ] Display exact catalogue MRPs and warranty terms, including size and bearing variants.
+- [ ] Verify every catalogue entry and run the production build.
+
 - [x] Remove the production sign-in handoff to `csifans.lovable.app`; use same-origin Google OAuth on Pages and preserve the Lovable preview broker.
 - [x] Keep database-backed admin authorization unchanged and verify the configured Site URL/redirect allow-list.
 - [x] Surface sanitized provider errors from assistant streams in the website and production logs; confirm the live Pages request returns Gemini HTTP 401 Unauthorized.
